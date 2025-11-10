@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "aras-mcp": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["C:/Users/src/OneDrive - TEN/01.Notes,Macros,PmlFrms/38.MCP/01.ARAS/aras-claude-agent/main.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
